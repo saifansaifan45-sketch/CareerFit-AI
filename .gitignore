@@ -1,0 +1,29 @@
+# Environment variables & secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated reports (keep folder via .gitkeep)
+reports/*
+!reports/.gitkeep
+
+# Logs
+*.log
